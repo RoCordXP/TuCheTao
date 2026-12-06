@@ -1,0 +1,21 @@
+# ==============================================
+#  TuCheTao - cau hinh chinh
+# ==============================================
+settings:
+  # Chu ky quet che tao (ticks). 20 ticks = 1 giay.
+  scan-interval-ticks: 20
+
+  # Tu dong luu toan bo du lieu (ticks). 6000 ticks = 5 phut.
+  autosave-ticks: 6000
+
+  # So AutoCraft kich hoat dong thoi / 1 nguoi choi.
+  # 0 = KHONG GIOI HAN - moi nguoi co the equip so may muon.
+  max-active-per-player: 0
+
+  # Hieu ung + am thanh khi kich hoat thanh cong.
+  activation-effect: true
+  activation-sound: true
+
+  # Thong bao actionbar khi tui do day -> plugin tu dung che tao (khong vot item).
+  # (Thong bao "thieu nguyen lieu" da duoc BO HOAN TOAN - may chi im lang cho.)
+  notify-inventory-full: true

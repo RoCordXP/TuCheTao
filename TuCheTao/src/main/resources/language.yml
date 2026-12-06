@@ -1,0 +1,242 @@
+# ======================================================================
+#  TuCheTao - language.yml  (ENGLISH)
+#  Every text line is automatically converted to SMALL CAPS FONT (a -> ᴀ).
+#  Write color codes normally (&a, &f, &l...) — the plugin protects the
+#  character right after "&", so "&a" NEVER breaks into "& ᴀ".
+#  Placeholders: {prefix} {name} {time} {perm} {recipe} {offer} {item} ...
+# ======================================================================
+
+prefix: "&8[&a&lTuCheTao&8] "
+
+messages:
+  no-permission:          "{prefix}&cYou don't have permission to use this command!"
+  player-only:            "{prefix}&cThis command can only be used by players."
+  usage-create:           "{prefix}&eUsage: &f/createcraft <name>"
+  usage-name:             "{prefix}&eUsage: &f/{command} <name>"
+  created:                "{prefix}&aCreated AutoCraft &f{name}&a. Run &e/editcraft {name} &ato configure it."
+  already-exists:         "{prefix}&cAutoCraft &f{name} &calready exists!"
+  not-found:              "{prefix}&cAutoCraft &f{name} &cnot found."
+  deleted:                "{prefix}&aDeleted AutoCraft &f{name}&a."
+  given:                  "{prefix}&aAdded the AutoCraft item &f{name} &ato your inventory."
+  inventory-full:         "{prefix}&cYour inventory is full, cannot receive the item!"
+  mode-on:                "{prefix}&aAutoCraft mode: &2ON &7— right-click an AutoCraft item to activate it."
+  mode-off:               "{prefix}&7AutoCraft mode: &cOFF &7— every running machine is paused."
+  mode-on-resumed:        "{prefix}&aEnabled! &f{count} &asaved machine(s) resumed."
+  activated:              "{prefix}&aActivated &f{name}&a! Runs every &e{time}s&a."
+  already-active:         "{prefix}&eThis AutoCraft is already running!"
+  max-active:             "{prefix}&cYou already activated the maximum of &f{max} &cAutoCraft(s)!"
+  inventory-full-craft:   "{prefix}&cInventory full! Clear some space to keep crafting."
+  saved-pending:          "{prefix}&aMachine &f{name} &asaved! Type &e/autocraft &ato start it &7({time}s/cycle)."
+  saved:                  "{prefix}&aAll changes saved!"
+  icon-set:               "{prefix}&aIcon set for &f{name}&a."
+  icon-empty:             "{prefix}&cNo icon selected! Click an item in your inventory."
+  prompt-recipe-name:     "{prefix}&eType the &frecipe name &ein chat… &7(type &ccancel &7to abort)"
+  prompt-time:            "{prefix}&eType the &fseconds &efor the default cycle… &7(type &ccancel &7to abort)"
+  prompt-time-rank:       "{prefix}&eType the &fnew seconds &efor rank &f{name}&e… &7(type &ccancel &7to abort)"
+  prompt-rank:            "{prefix}&eType in chat like this: &fname;permission;seconds &7(type &ccancel &7to abort)"
+  input-cancelled:        "{prefix}&7Input cancelled."
+  invalid-number:         "{prefix}&cInvalid number, please enter a positive integer."
+  invalid-format:         "{prefix}&cWrong format! Example: &fvip;tuchetao.time.vip;30"
+  recipe-created:         "{prefix}&aRecipe &f{recipe} &acreated — let's set it up!"
+  recipe-saved:           "{prefix}&aRecipe &f{recipe} &asaved."
+  recipe-deleted:         "{prefix}&aRecipe &f{recipe} &adeleted."
+  recipe-need-io:         "{prefix}&cNeeds at least &f1 input &cand &f1 output &c(right-click to assign)!"
+  rank-added:             "{prefix}&aRank &f{name} &aadded (down to &e{time}s&a)."
+  rank-updated:           "{prefix}&aRank &f{name} &ais now &e{time}s&a."
+  rank-deleted:           "{prefix}&aRank &f{name} &adeleted."
+  time-set:               "{prefix}&aDefault time: &e{time}s&a."
+
+  # ---------- Trade GUI ----------
+  trade-created:          "{prefix}&aCreated Trade GUI &f{name}&a. Run &e/edittrade {name} &ato configure it."
+  trade-exists:           "{prefix}&cTrade GUI &f{name} &calready exists!"
+  trade-not-found:        "{prefix}&cTrade GUI &f{name} &cnot found."
+  trade-deleted:          "{prefix}&aDeleted Trade GUI &f{name}&a."
+  trade-empty:            "{prefix}&cTrade GUI &f{name} &chas no trade set up yet!"
+  player-offline:         "{prefix}&cPlayer &f{name} &cis not online."
+  prompt-offer-name:      "{prefix}&eType the &ftrade name &ein chat… &7(type &ccancel &7to abort)"
+  prompt-cooldown:        "{prefix}&eType the &fcooldown seconds &ebetween trades &7(0 = no limit)"
+  offer-created:          "{prefix}&aTrade &f{offer} &acreated — let's set it up!"
+  offer-saved:            "{prefix}&aTrade &f{offer} &asaved."
+  offer-deleted:          "{prefix}&aTrade &f{offer} &adeleted."
+  offer-need-io:          "{prefix}&cNeeds at least &f1 input &cand &f1 output &c(right-click to set)!"
+  inputs-merged:          "{prefix}&7Merged &f{from} &7slots → &f{to} &7requirement(s): {summary}"
+  trade-success:          "{prefix}&aTrade successful! You received &f{item}&a."
+  trade-missing:          "{prefix}&cYou don't have the exact required items!"
+  trade-full:             "{prefix}&cInventory full — clear some space and try again."
+  trade-cooldown:         "{prefix}&ePlease wait &f{time}s &ebefore trading again."
+  trade-invalid:          "{prefix}&cThis trade is not fully configured."
+
+gui:
+  main-title:             "&8⚙ AutoCraft &8• &f{name}"
+  icon-title:             "&8Set Icon &8• &f{name}"
+  recipes-title:          "&8Recipes &8• &f{name}"
+  setup-title:            "&8Recipe Setup &8• &f{name}"
+  time-title:             "&8Timing &8• &f{name}"
+
+  btn-set-icon:           "&fSet Display Icon"
+  btn-set-icon-lore:
+    - "&7Pick one item from your inventory"
+    - "&7(with name/lore) as the icon."
+  btn-recipes:            "&fCrafting Recipes"
+  btn-recipes-lore:
+    - "&7Create & manage the list"
+    - "&7of conversion recipes."
+  btn-time:               "&fTiming Setup"
+  btn-time-lore:
+    - "&7Default cycle + custom time"
+    - "&7per rank / permission."
+  btn-save:               "&a✔ Save Changes"
+  btn-save-lore:
+    - "&7Writes the whole configuration"
+    - "&7down to crafts/{name}.yml"
+  btn-back:               "&c← Back"
+  btn-back-lore:
+    - "&7Return to the previous menu."
+  btn-new:                "&a＋ Create New Recipe"
+  btn-new-lore:
+    - "&7Click → type the name in chat"
+    - "&7→ the setup screen opens."
+  btn-icon-hint:          "&eClick an item in your inventory to pick it"
+
+  # ---------- Pagination (shared by every list screen) ----------
+  btn-next-page:          "&aNext Page →"
+  btn-next-page-lore:
+    - "&7Go to page &f{page}&7."
+  btn-prev-page:          "&a← Previous Page"
+  btn-prev-page-lore:
+    - "&7Go back to page &f{page}&7."
+  page-indicator:         "&fPage &e{current}&7/&e{total}"
+  page-indicator-lore:
+    - "&7Use the arrows beside this book"
+    - "&7to browse through the pages."
+  recipes-title-page:     "&8Recipes &8• &f{name} &8({current}/{total})"
+  time-title-page:        "&8Timing &8• &f{name} &8({current}/{total})"
+  btn-default-time:       "&fDefault Time"
+  btn-default-time-lore:
+    - "&7Applies to every player."
+    - "&7Current: &e{time}s"
+    - ""
+    - "&fClick to type new seconds."
+  btn-rank-create:        "&a＋ Create Rank Time"
+  btn-rank-create-lore:
+    - "&7Players holding the matching"
+    - "&7permission get faster AutoCraft."
+    - ""
+    - "&fClick → type: &e name;permission;seconds"
+  recipe-entry-name:      "&f{recipe}"
+  recipe-entry-lore:
+    - "&7{inputs} input(s) → {output}"
+    - ""
+    - "&fLeft-click: &aSetup"
+    - "&fRight-click: &cDelete"
+  rank-entry-lore:
+    - "&7Requires permission: &f{perm}"
+    - "&7to reduce the AutoCraft time."
+    - "&7Cycle: &e{time}s"
+    - ""
+    - "&fLeft-click: &aEdit seconds"
+    - "&fRight-click: &cDelete"
+  setup-hint:             "&eSetup Guide"
+  setup-hint-lore:
+    - "&7From your &finventory&7 (originals are kept):"
+    - "&fLeft-click: &7add as an input slot"
+    - "&fRight-click: &7set as the &6output"
+    - ""
+    - "&7On the &fgrid&7:"
+    - "&fLeft-click: &a+1 &7amount &8(shift +8)"
+    - "&fRight-click: &c-1 &7amount &8(0 = remove)"
+    - ""
+    - "&7Two slots of the &fsame item &7are merged:"
+    - "&8Any amounts: 64+1 → 65, 64+64 → 128."
+    - "&8Output slot: {slot} — gray glass frame."
+  divider-name:           "&8▌"
+  divider-lore:
+    - "&7Divider separating the zones."
+    - "&7Left: &finputs"
+    - "&7Right: &6output"
+  output-empty:           "&6Output Slot &8(empty)"
+  output-empty-lore:
+    - "&7This slot produces the target item."
+    - ""
+    - "&fRight-click &7an item in your"
+    - "&7inventory to place it here."
+  icon-hint-lore:
+    - "&7The chosen item keeps its"
+    - "&7name & lore as the icon."
+    - "&7Click the icon slot to clear."
+
+  # ---------- Trade GUI ----------
+  trade-main-title:       "&8⚖ Trade &8• &f{name}"
+  trade-offers-title:     "&8Trades &8• &f{name}"
+  trade-setup-title:      "&8Trade Setup &8• &f{name}"
+  trade-time-title:       "&8Cooldown &8• &f{name}"
+  trade-shop-title:       "&8⚖ Trade Shop"
+  trade-shop-title-custom: "&8{title}"
+  trade-shop-title-suffix: " &8({current}/{total})"
+  trade-offers-title-page: "&8Trades &8• &f{name} &8({current}/{total})"
+  trade-time-title-page:  "&8Cooldown &8• &f{name} &8({current}/{total})"
+
+  btn-trade-offers:       "&fTrade Offers"
+  btn-trade-offers-lore:
+    - "&7Create & manage the items"
+    - "&7available in this Trade GUI."
+    - ""
+    - "&7Currently: &e{count} &7offer(s)"
+  btn-trade-preview:      "&bPreview Trade GUI"
+  btn-trade-preview-lore:
+    - "&7Opens the exact screen players"
+    - "&7see when running &f/tradegui {name}&7."
+  btn-trade-time:         "&fTrade Cooldown"
+  btn-trade-time-lore:
+    - "&7Delay between two trades."
+    - "&7Current: &e{time}s &8(0 = no limit)"
+  btn-trade-new:          "&a＋ Create New Trade"
+  btn-trade-new-lore:
+    - "&7Click → type the name in chat"
+    - "&7→ the setup screen opens."
+  btn-trade-default-time: "&fDefault Cooldown"
+  btn-trade-default-time-lore:
+    - "&7Applies to every player."
+    - "&7Current: &e{time}s"
+    - ""
+    - "&fClick to type new seconds."
+  trade-offer-entry-name: "&f{offer}"
+  trade-offer-entry-lore:
+    - "&7{inputs} input(s) → {output}"
+    - ""
+    - "&fLeft-click: &aSetup"
+    - "&fRight-click: &cDelete"
+  trade-setup-hint:       "&eTrade Setup Guide"
+  trade-setup-hint-lore:
+    - "&7From your &finventory&7 (originals are kept):"
+    - "&fLeft-click: &7add an item players"
+    - "&7must pay &8(exact NBT required)"
+    - "&fRight-click: &7set the &6item they receive"
+    - ""
+    - "&7On the &fgrid&7: left &a+1&7, right &c-1 &8(0 = remove)"
+    - ""
+    - "&7Two slots of the &fsame item &7are merged:"
+    - "&8Any amounts: 64+1 → 65, 64+64 → 128."
+    - "&8Output slot: {slot}"
+  trade-item-lore-header:
+    - "&7Cost:"
+  trade-item-need-ok:
+    - "  &a✔ &f{item} &8×&f{need} &8(have {have})"
+  trade-item-need-missing:
+    - "  &c✖ &f{item} &8×&f{need} &8(have {have})"
+  trade-item-ready:
+    - "&a➤ Click to trade"
+    - "&8Left ×1 · Right ×8 · Shift max"
+  trade-item-lack:
+    - "&c✖ Missing required items"
+    - "&8Items must match the exact NBT."
+  trade-item-cooldown:
+    - "&e⌛ Cooldown: &f{time}s"
+
+items:
+  give-name:              "&b{name}"
+  give-lore:
+    - "&7Enable &e/autocraft &7then right-click"
+    - "&7to activate this crafting machine."
+    - ""
+    - "&8Default cycle: {time}s"

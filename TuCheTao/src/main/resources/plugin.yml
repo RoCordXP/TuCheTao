@@ -1,0 +1,52 @@
+name: TuCheTao
+version: ${project.version}
+main: com.tuchetao.TuCheTao
+api-version: '1.21'
+folia-supported: true          # Bat buoc de Folia nap plugin
+load: POSTWORLD
+authors: [TuCheTao]
+description: AutoCraft - tu dong chuyen doi nguyen lieu tho theo thoi gian
+website: https://tuchetao.example
+
+commands:
+  createcraft:
+    description: Tao moi mot AutoCraft
+    usage: /createcraft <ten>
+    permission: tuchetao.admin
+  editcraft:
+    description: Mo GUI chinh sua AutoCraft
+    usage: /editcraft <ten>
+    permission: tuchetao.admin
+  givecraft:
+    description: Nhan vat pham AutoCraft (dinh danh bang PDC)
+    usage: /givecraft <ten>
+    permission: tuchetao.admin
+  delcraft:
+    description: Xoa mot AutoCraft
+    usage: /delcraft <ten>
+    permission: tuchetao.admin
+  autocraft:
+    description: Bat/tat che do AutoCraft (moi nguoi choi)
+    usage: /autocraft
+
+  # ---------- He thong Trade GUI ----------
+  createtrade:
+    description: Tao moi mot Trade GUI
+    usage: /createtrade <ten>
+    permission: tuchetao.admin
+  edittrade:
+    description: Mo GUI chinh sua Trade (khong co phan icon)
+    usage: /edittrade <ten>
+    permission: tuchetao.admin
+  deltrade:
+    description: Xoa mot Trade GUI
+    usage: /deltrade <ten>
+    permission: tuchetao.admin
+  tradegui:
+    description: Mo Trade GUI de doi vat pham
+    usage: /tradegui <ten> [nguoi_choi]
+
+permissions:
+  tuchetao.admin:
+    description: Quyen quan tri toan bo TuCheTao
+    default: op
